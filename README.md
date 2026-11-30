@@ -1,8 +1,7 @@
-# Helminths in privately owned dogs with outdoor access in Germany – statistical analysis
+# Helminths in a sample of privately owned dogs with outdoor access in Germany – statistical analysis
 
-Code for the statistical analysis of the manuscript *"Gastrointestinal and Respiratory Helminths in Privately
-Owned Dogs with Outdoor Access in Germany: Prevalence and Associations with Hunting Use and Owner-Reported
-Data"* (Geks et al., submitted to *Pets*).
+Code for the statistical analysis of the manuscript *"Gastrointestinal and Respiratory Helminths in a sample of Privately Owned Dogs with Outdoor Access in
+Germany: Prevalence and Associations with Hunting Use and Owner-Reported Data"* (Geks et al., submitted to *Pets*).
 
 The analysis relates the infection status of each dog (faecal flotation examined by parasitologists) to
 owner-reported questionnaire data, using univariable association tests and a multivariable logistic
@@ -14,7 +13,7 @@ The data are **not included** in this repository. They are available from the au
 request. To reproduce the analysis, place the raw data file in `data/raw/`:
 
 ```
-data/raw/Daten_für_Statistik_KIvsMensch_Version2.0.xlsx
+data/raw/Geks2026_raw_daten.xlsx
 ```
 
 ## Repository structure
